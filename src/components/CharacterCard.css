@@ -1,0 +1,54 @@
+
+.character-card {
+  display: flex;
+  border-radius: .5rem;
+  overflow: hidden;
+  width: 100%;
+  max-width: 400px;
+}
+
+.character-card .pic {
+  width: 45%;
+  height: 200px;
+  flex-shrink: 0;
+}
+
+.character-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.character-card .info {
+  flex-grow: 1;
+  min-width: 0;
+  background-color: #555555;
+  padding: 1rem;
+  color: white;
+  overflow-wrap: break-word;
+}
+
+.character-card .info p {
+  display: flex;
+  align-items: center;
+  gap: .25rem;
+  margin-top: .5rem;
+}
+
+.character-card .info p::before {
+  content: '';
+  display: block;
+  height: 6px;
+  width: 6px;
+  border-radius: 3px;
+  background-color: orange;
+  flex-shrink: 0;
+}
+
+.character-card .info p.alive::before {
+  background-color: green;
+}
+
+.character-card .info p.dead::before {
+  background-color: red;
+}
